@@ -18,4 +18,4 @@ This is my first landing page project from Elzero Web School, built with pure HT
 - Responsive Design
 
 ## 🌐 Live Demo
-[View Live Project]
+[View Live Project] (https://mohamed-abdalla-dev.github.io/landing-page-html-css/)
